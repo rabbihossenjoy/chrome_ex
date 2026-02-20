@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "New Tab Site Override",
+    "version": "1.0",
+    "description": "Overrides the new tab page to show a specific site always without changing the URL.",
+    "chrome_url_overrides": {
+        "newtab": "index.html"
+    },
+    "permissions": [
+        "declarativeNetRequest"
+    ],
+    "host_permissions": [
+        "*://*/*"
+    ],
+    "declarative_net_request": {
+        "rule_resources": [
+            {
+                "id": "ruleset_1",
+                "enabled": true,
+                "path": "rules.json"
+            }
+        ]
+    }
+}
